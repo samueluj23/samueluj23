@@ -1,6 +1,6 @@
 # Samuel James
 
-Growth and Marketing Lead
+Growth and Marketing Leader
 
 I lead growth for brands and products. I grow products through community, creators, partnerships and content-led organic growth, across consumer, Web3 and AI. I co-founded rigitiX and grew it from one city to five with no paid acquisition.
 
