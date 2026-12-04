@@ -2,7 +2,7 @@
 
 Growth and Marketing Lead
 
-I lead growth for brands and products. I grow products through community, creators, partnerships and content-led organic growth, across consumer, Web3 and AI.
+I lead growth for brands and products. I grow products through community, creators, partnerships and content-led organic growth, across consumer, Web3 and AI. I co-founded rigitiX and grew it from one city to five with no paid acquisition.
 
 - [Portfolio](https://samueluj23.github.io/)
 - [CV](https://samueluj23.github.io/cv.pdf)
